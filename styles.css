@@ -160,3 +160,34 @@ p {
   line-height: 1.7;
 }
 
+
+/* upcoming talks under the profile links */
+.profile-upcoming {
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid #e8dcc4;
+  font-size: 0.9rem;
+}
+
+.profile-upcoming p {
+  text-align: left;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+.profile-upcoming p strong {
+  color: #6b5d52;
+  font-weight: 600;
+}
+
+.profile-upcoming p:has(strong) {
+  margin-top: 0.7rem;
+}
+
+.profile-upcoming p:first-child {
+  margin-top: 0;
+}
+
+.profile-upcoming a {
+  display: block;
+}
