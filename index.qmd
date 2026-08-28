@@ -18,18 +18,6 @@ title: ""
 
 </div>
 
-<div class="profile-upcoming">
-
-**Upcoming discussion**
-
-[IIPF 2026 Discussion](files/Doeleman_IIPF2026_Discussion.pdf)
-
-**Upcoming presentation**
-
-[IIPF 2026 Presentation](files/Doeleman_IIPF2026_Presentation.pdf)
-
-</div>
-
 :::
 
 ::: {.g-col-8}
