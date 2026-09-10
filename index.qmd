@@ -1,5 +1,7 @@
 ---
 title: ""
+pagetitle: "Ruby Doeleman"
+description: "Postdoctoral researcher in public economics and international corporate taxation at WU Vienna."
 ---
 
 :::: {.grid .align-top}
