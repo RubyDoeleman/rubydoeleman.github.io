@@ -5,7 +5,7 @@ project:
 website:
   title: "Ruby Doeleman"
   site-url: "https://rubydoeleman.github.io"
-  description: "PhD researcher in public economics and international corporate taxation at WU Vienna."
+  description: "Postdoctoral researcher in public economics and international corporate taxation at WU Vienna."
 
   navbar:
     background: white
