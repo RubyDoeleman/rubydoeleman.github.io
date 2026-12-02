@@ -12,7 +12,7 @@ description: "Postdoctoral researcher in public economics and international corp
 
 <div class="profile-links">
 
-[Mail](mailto:rubydoeleman@wu.ac.at)
+[Mail](mailto:ruby.doeleman@uibk.ac.at)
 [Google Scholar](https://scholar.google.com/citations?user=ESTk7dQAAAAJ&hl=en)
 [LinkedIn](https://www.linkedin.com/in/rubydoeleman/) 
 [X](https://x.com/rubydoeleman) 
